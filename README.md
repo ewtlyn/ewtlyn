@@ -49,4 +49,4 @@ Software engineer
 
 ---
 
-📫 Связаться: alaskalove666@gmail.con / t.me/ewtlyn
+📫 Связаться: alaskalove666@gmail.com / t.me/ewtlyn
