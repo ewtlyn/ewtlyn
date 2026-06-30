@@ -51,4 +51,4 @@ Running a product with a live audience of 5,000+ users — working across deskto
 
 ---
 
-📫 Contact: alaskalove666@gmail.com | t.me/ewtlyn
+📫 Contact: alaskalove666@gmail.com | https://t.me/ewtlyn
