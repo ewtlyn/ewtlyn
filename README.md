@@ -1,6 +1,8 @@
 # Hi 👋
 
-Software engineer
+Fullstack Developer. 3rd-year student, Saint Petersburg.
+
+Running a product with a live audience of 5,000+ users — working across desktop, web, and mobile development.
 
 ### 🛠 Languages
 
@@ -35,18 +37,18 @@ Software engineer
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-## 📌 Проекты
+## 📌 Projects
 
-| Проект | Описание | Стек |
+| Project | Description | Stack |
 |---|---|---|
-| [ECHO](https://github.com/ewtlyn/ECHO) | Десктопное приложение для фотоархива с социальными функциями | C#, Avalonia, EF Core, PostgreSQL |
-| [Laud](https://github.com/ewtlyn/Laud) | Платформа синхронного просмотра видео (аналог Rave) | Node.js, Vite, WebSocket |
-| [SKlink](https://github.com/ewtlyn/SKlink) | Чат-менеджер для Telegram — модерация, роли, статистика | Node.js, PostgreSQL |
+| [ECHO](https://github.com/ewtlyn/ECHO) | Desktop application for a personal photo archive with social features | C#, Avalonia, EF Core, PostgreSQL |
+| [Laud](https://github.com/ewtlyn/Laud) | Synchronized video-watching platform (Rave-like) | Node.js, Vite, WebSocket |
+| [SKlink](https://github.com/ewtlyn/SKlink) | Telegram chat manager — moderation, roles, activity stats | Node.js, PostgreSQL |
 
-## 🏆 Хакатоны
+## 🏆 Hackathons
 
-[SPB-Hackaton-13.10-Solution](https://github.com/DesertChaos/SPB-Hackaton-13.10-Solution) — командное решение на хакатоне в Санкт-Петербурге.
+[SPB-Hackaton-13.10-Solution](https://github.com/DesertChaos/SPB-Hackaton-13.10-Solution) — team solution from a hackathon in Saint Petersburg.
 
 ---
 
-📫 Связаться: alaskalove666@gmail.com / t.me/ewtlyn
+📫 Contact: alaskalove666@gmail.com | t.me/ewtlyn
